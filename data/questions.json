@@ -1,0 +1,26 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question": "What is Python?",
+            "options": [
+                "Programming Language",
+                "Database",
+                "Framework",
+                "Browser"
+            ],
+            "correct": 0
+        },
+        {
+            "id": 2,
+            "question": "Which keyword is used for loops?",
+            "options": [
+                "if",
+                "while",
+                "print",
+                "class"
+            ],
+            "correct": 1
+        }
+    ]
+}

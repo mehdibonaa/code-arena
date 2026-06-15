@@ -1,0 +1,12 @@
+{
+    "players":[
+        {
+            "username":"Ahmed",
+            "score":95
+        },
+        {
+            "username":"Mehdi",
+            "score":88
+        }
+    ]
+}

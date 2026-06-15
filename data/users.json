@@ -1,0 +1,12 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "username": "Ahmed",
+            "email": "ahmed@gmail.com",
+            "password": "ahmed123",
+            "level": 1,
+            "xp": 0
+        }
+    ]
+}
